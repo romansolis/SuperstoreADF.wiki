@@ -1,1 +1,1 @@
-(https://github.com/romansolis/SuperstoreADF/blob/main/CosmosDB%20Container.JPG)
+![](https://github.com/romansolis/SuperstoreADF/blob/main/CosmosDB%20Container.JPG)
